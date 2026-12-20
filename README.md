@@ -1,0 +1,1 @@
+# simulacao_ransomware_e_keylogger
